@@ -1,0 +1,1069 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>瓜子影视_在线追剧高清片库_影视资讯与片单推荐</title>
+<meta name="description" content="瓜子影视是专注中文影视的内容平台，提供在线追剧、高清片库、剧集资讯与片单推荐，覆盖国产剧、热门电影、综艺动漫等栏目。">
+<meta name="keywords" content="瓜子影视,在线追剧,高清片库,影视资讯,片单推荐">
+<meta name="theme-color" content="#e1473b">
+<link rel="canonical" href="https://www.guazi-yingshi.example/">
+<meta property="og:title" content="瓜子影视_在线追剧高清片库_影视资讯与片单推荐">
+<meta property="og:description" content="瓜子影视是专注中文影视的内容平台，提供在线追剧、高清片库、剧集资讯与片单推荐。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "瓜子影视",
+  "alternateName": "Guazi Yingshi",
+  "url": "https://www.guazi-yingshi.example/",
+  "description": "瓜子影视是专注中文影视的内容平台，提供在线追剧、高清片库、剧集资讯与片单推荐，覆盖国产剧、热门电影、综艺动漫等栏目。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "瓜子影视",
+    "url": "https://www.guazi-yingshi.example/",
+    "logo": "https://www.guazi-yingshi.example/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#e1473b;
+  --brand-dark:#b6342a;
+  --brand-soft:#fdeceb;
+  --accent:#1f7a8c;
+  --ink:#1e2430;
+  --ink-2:#3d4657;
+  --muted:#6b7484;
+  --line:#e4e7ee;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(30,36,48,.08);
+  --container:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  font-size:1rem;
+  line-height:1.75;
+  -webkit-text-size-adjust:100%;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{margin:0 0 .6em;line-height:1.3;letter-spacing:.01em}
+p{margin:0 0 1em}
+.container{width:100%;max-width:var(--container);margin:0 auto;padding:0 1.25rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* 顶部信息条 */
+.topbar{background:#171c26;color:#dfe4ee;font-size:.8rem}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;min-height:38px;gap:1rem}
+.topbar span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.32rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand);flex:0 0 auto;
+}
+.logo-mark{
+  width:30px;height:30px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),#f4794b);
+  color:#fff;font-size:.78rem;display:grid;place-items:center;
+  box-shadow:0 4px 12px rgba(225,71,59,.35);
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.15rem}
+.nav a{
+  display:block;padding:.5rem .82rem;border-radius:9px;
+  font-size:.94rem;color:var(--ink-2);font-weight:500;
+  transition:background .18s,color .18s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav a[aria-current="true"]{color:var(--brand);background:#fff2f1}
+.header-actions{display:flex;align-items:center;gap:.5rem}
+.search-wrap{position:relative}
+.search-input{
+  width:min(220px,38vw);
+  padding:.52rem .8rem .52rem 2.1rem;
+  border:1px solid var(--line);border-radius:999px;
+  background:#fff;font-size:.88rem;color:var(--ink);
+  transition:border-color .18s,box-shadow .18s;
+}
+.search-input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(225,71,59,.15)}
+.search-icon{position:absolute;left:.72rem;top:50%;transform:translateY(-50%);font-size:.82rem;color:var(--muted);pointer-events:none}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:42px;height:40px;color:var(--ink-2);font-size:1.1rem;align-items:center;justify-content:center;
+}
+.search-tip{
+  position:absolute;top:calc(100% + .5rem);right:0;min-width:230px;
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  box-shadow:var(--shadow);padding:.5rem;font-size:.84rem;color:var(--ink-2);
+  display:none;z-index:70;
+}
+.search-tip.show{display:block}
+.search-tip li{padding:.4rem .55rem;border-radius:8px}
+.search-tip li:hover{background:var(--brand-soft)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 480px at 12% -10%,rgba(225,71,59,.22),transparent 60%),
+    radial-gradient(900px 460px at 92% 8%,rgba(31,122,140,.2),transparent 62%),
+    linear-gradient(180deg,#fff 0%,#f3f5fa 100%);
+  padding:3.2rem 0 2.8rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid rgba(225,71,59,.28);color:var(--brand-dark);
+  padding:.3rem .78rem;border-radius:999px;font-size:.78rem;font-weight:600;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.72rem,4.2vw,2.62rem);color:#141a24}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero-lead{font-size:1.02rem;color:var(--ink-2);max-width:38em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:11px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(225,71,59,.32)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.stat b{display:block;font-size:1.34rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--muted)}
+.hero-card{
+  background:#fff;border-radius:20px;box-shadow:var(--shadow);
+  padding:1.1rem;border:1px solid var(--line);
+}
+.hero-card figure{margin:0;border-radius:14px;overflow:hidden;background:#e9ecf3}
+.hero-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card figcaption{padding:.85rem .35rem .2rem;font-size:.86rem;color:var(--muted)}
+.hero-card figcaption strong{display:block;color:var(--ink);font-size:1rem;margin-bottom:.15rem}
+
+/* 通用 section */
+section{padding:3.1rem 0}
+.section-head{max-width:52em;margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.32rem,2.6vw,1.86rem);color:#141a24}
+.section-head .kicker{
+  color:var(--brand-dark);font-weight:700;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;
+  display:block;margin-bottom:.4rem;
+}
+.section-head p{color:var(--ink-2);margin:0}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* 标签筛选 */
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.tag{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);font-size:.86rem;font-weight:500;
+  transition:all .18s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(225,71,59,.28)}
+
+/* 影片网格 */
+.grid{display:grid;gap:1.15rem;grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(225,71,59,.4)}
+.card-media{position:relative;background:#e9ecf3}
+.card-media img{aspect-ratio:3/4;width:100%;object-fit:cover}
+.badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(23,28,38,.82);color:#fff;
+  font-size:.72rem;font-weight:600;padding:.2rem .55rem;border-radius:7px;letter-spacing:.02em;
+}
+.rate{
+  position:absolute;bottom:.6rem;right:.6rem;background:rgba(225,71,59,.94);color:#fff;
+  font-size:.76rem;font-weight:700;padding:.16rem .5rem;border-radius:7px;
+}
+.card-body{padding:.85rem .9rem 1rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:.98rem;margin-bottom:.3rem;line-height:1.45}
+.card-body p{font-size:.82rem;color:var(--muted);margin:0 0 .75rem;flex:1}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.78rem;color:var(--muted);gap:.4rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;
+  padding:.28rem .55rem;font-size:.76rem;color:var(--ink-2);display:inline-flex;align-items:center;gap:.25rem;
+  transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.on{background:var(--brand-soft);border-color:rgba(225,71,59,.5);color:var(--brand-dark);font-weight:600}
+.empty-tip{
+  grid-column:1/-1;text-align:center;padding:2.2rem 1rem;color:var(--muted);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);font-size:.92rem;
+}
+
+/* 编辑精选 / 榜单 */
+.rank-list{display:grid;gap:.85rem;grid-template-columns:repeat(2,minmax(0,1fr))}
+.rank-item{
+  display:flex;gap:.9rem;align-items:center;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.75rem .9rem;transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.rank-item:hover{border-color:rgba(31,122,140,.5);box-shadow:0 8px 22px rgba(30,36,48,.07);transform:translateY(-2px)}
+.rank-no{
+  width:38px;height:38px;flex:0 0 auto;border-radius:11px;display:grid;place-items:center;
+  font-weight:800;font-size:.95rem;background:var(--brand-soft);color:var(--brand-dark);
+}
+.rank-no.top{background:var(--brand);color:#fff}
+.rank-info{flex:1;min-width:0}
+.rank-info strong{display:block;font-size:.95rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rank-info span{font-size:.8rem;color:var(--muted)}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.34rem .72rem;font-size:.8rem;color:var(--ink-2);display:inline-flex;align-items:center;gap:.3rem;
+  transition:all .18s;white-space:nowrap;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.on{background:var(--brand-soft);border-color:rgba(225,71,59,.55);color:var(--brand-dark);font-weight:600}
+.like-btn.on .heart{transform:scale(1.18)}
+.heart{display:inline-block;transition:transform .2s}
+
+/* 资讯 */
+.news-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem}
+.news-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.news-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.news-card img{aspect-ratio:16/9;object-fit:cover;width:100%;background:#e9ecf3}
+.news-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.news-body time{font-size:.78rem;color:var(--accent);font-weight:600}
+.news-body h3{font-size:1.02rem;margin:.35rem 0 .45rem}
+.news-body p{font-size:.86rem;color:var(--ink-2);margin:0 0 .9rem;flex:1}
+.news-actions{display:flex;gap:.5rem;flex-wrap:wrap}
+
+/* FAQ */
+.faq{max-width:900px}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);display:flex;gap:.7rem;align-items:center;justify-content:space-between;
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .arrow{transition:transform .22s;color:var(--brand);flex:0 0 auto}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem}
+.faq-a p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* 数据块 & 关于 */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:start}
+.about-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:0 6px 20px rgba(30,36,48,.05)}
+.about-card h3{font-size:1.08rem}
+.feature-list{display:grid;gap:.8rem}
+.feature{display:flex;gap:.75rem;align-items:flex-start}
+.feature .dot{
+  width:32px;height:32px;flex:0 0 auto;border-radius:10px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:700;font-size:.86rem;
+}
+.feature strong{display:block;font-size:.95rem}
+.feature span{font-size:.86rem;color:var(--ink-2)}
+
+/* 订阅 */
+.subscribe{
+  background:linear-gradient(120deg,#1e2430,#2f3a4f);
+  color:#eaeef6;border-radius:22px;padding:2rem 1.6rem;margin:0 auto;max-width:var(--container);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.subscribe h2{color:#fff;font-size:1.45rem;margin-bottom:.4rem}
+.subscribe p{color:#c3ccdb;font-size:.9rem;margin:0}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1;min-width:180px;padding:.75rem .9rem;border-radius:11px;border:1px solid #3d4a60;
+  background:#222a38;color:#fff;font-size:.9rem;
+}
+.sub-form input::placeholder{color:#8794a8}
+.sub-form input:focus{outline:none;border-color:var(--brand)}
+.sub-msg{font-size:.82rem;color:#8fe3b0;width:100%;min-height:1.2em}
+
+/* 页脚 */
+.site-footer{background:#171c26;color:#aeb8c9;padding:2.6rem 0 1.4rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.75rem}
+.site-footer a{color:#aeb8c9;font-size:.86rem;display:block;padding:.22rem 0;transition:color .18s}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.86rem;color:#8c97aa}
+.footer-logo{font-size:1.24rem;font-weight:800;color:#fff;margin-bottom:.6rem;display:block}
+.footer-bottom{
+  border-top:1px solid #2a3242;margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#7f8ba0;
+}
+
+/* 回到顶部 & Toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:80;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-dark);font-size:1.1rem;font-weight:700;
+  display:grid;place-items:center;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .25s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,14px);
+  background:rgba(23,28,38,.94);color:#fff;padding:.65rem 1.15rem;border-radius:999px;
+  font-size:.86rem;opacity:0;visibility:hidden;transition:all .25s;z-index:90;
+  box-shadow:0 10px 28px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .news-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-card{max-width:640px}
+  .about-grid{grid-template-columns:1fr}
+  .subscribe{grid-template-columns:1fr;text-align:left}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .header-inner{flex-wrap:wrap;padding:.6rem 0;row-gap:.6rem}
+  .nav-toggle{display:inline-flex}
+  .nav{
+    order:3;flex:0 0 100%;width:100%;margin-left:0;
+    max-height:0;overflow:hidden;transition:max-height .28s ease;
+    border-top:1px solid var(--line);
+  }
+  .nav.open{max-height:420px}
+  .nav ul{flex-direction:column;padding:.5rem 0;gap:.1rem}
+  .nav a{padding:.7rem .8rem;font-size:.95rem}
+  .header-actions{margin-left:auto}
+  .search-input{width:min(160px,42vw)}
+  .hero{padding:2.2rem 0 2rem}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem}
+  .news-grid{grid-template-columns:1fr}
+  .rank-list{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+  .subscribe{padding:1.6rem 1.2rem;border-radius:18px}
+}
+@media (max-width:480px){
+  .grid{grid-template-columns:1fr 1fr}
+  .card-body h3{font-size:.92rem}
+  .logo{font-size:1.16rem}
+  .hero-stats{gap:1.1rem}
+  .stat b{font-size:1.16rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>瓜子影视 · 专注中文影视内容 · 每日片库与资讯更新</span>
+    <span>本期编辑时间：2026年12月3日</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="瓜子影视首页">
+      <span class="logo-mark" aria-hidden="true">瓜</span>
+      瓜子影视
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开导航菜单">☰</button>
+
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#library">片库</a></li>
+        <li><a href="#charts">热剧榜</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#guide">追剧指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <div class="search-wrap">
+        <span class="search-icon" aria-hidden="true">🔍</span>
+        <input class="search-input" id="searchInput" type="search" placeholder="搜索剧名、题材…" aria-label="搜索片库内容" autocomplete="off">
+        <ul class="search-tip" id="searchTip" aria-live="polite"></ul>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">瓜子影视 · 中文影视内容社区</span>
+        <h1 id="heroTitle">瓜子影视：把好剧、好片、好资讯装在同一个<em>片库</em>里</h1>
+        <p class="hero-lead">瓜子影视以清晰的栏目与分类，整理国产剧、都市情感、悬疑罪案、古装传奇、电影与综艺动漫等内容。你可以在这里按题材筛选、查看口碑评分、阅读剧集解析，也能找到适合周末连看的片单。瓜子影视坚持内容有据、信息完整，让每一次点击都有明确的方向。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#library">进入片库筛选</a>
+          <a class="btn btn-ghost" href="#guide">查看追剧指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>6,800+</b><span>片库收录条目</span></div>
+          <div class="stat"><b>42</b><span>细分题材标签</span></div>
+          <div class="stat"><b>每日</b><span>资讯与榜单更新</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=1200&q=70" alt="瓜子影视首页主视觉：影院银幕与观众席的暖色灯光" loading="eager" width="1200" height="750">
+          <figcaption>
+            <strong>本周焦点：都市情感剧《长街灯火》上线</strong>
+            瓜子影视为你梳理剧情脉络、演员阵容与更新节奏，附同类题材推荐。
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 片库筛选 -->
+  <section id="library" class="alt-bg" aria-labelledby="libraryTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Film Library</span>
+        <h2 id="libraryTitle">瓜子影视片库：按题材筛选，快速锁定想看的内容</h2>
+        <p>片库是瓜子影视的核心栏目。每部作品都标注了类型、年份、口碑分与一句话看点，帮助你判断是否值得加入待看清单。使用下方标签即可在前端即时筛选，卡片右上角可切换收藏状态。</p>
+      </div>
+
+      <div class="tags" role="group" aria-label="按题材筛选片库">
+        <button class="tag active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="tag" data-filter="都市" aria-pressed="false">都市情感</button>
+        <button class="tag" data-filter="悬疑" aria-pressed="false">悬疑罪案</button>
+        <button class="tag" data-filter="古装" aria-pressed="false">古装传奇</button>
+        <button class="tag" data-filter="电影" aria-pressed="false">院线电影</button>
+        <button class="tag" data-filter="动漫" aria-pressed="false">动漫国创</button>
+      </div>
+
+      <div class="grid" id="filmGrid" aria-live="polite">
+        <article class="card" data-cat="都市">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=70" alt="瓜子影视片库条目《长街灯火》都市情感剧剧照氛围图" loading="lazy" width="600" height="800">
+            <span class="badge">都市</span>
+            <span class="rate">9.2</span>
+          </div>
+          <div class="card-body">
+            <h3>长街灯火</h3>
+            <p>三代同堂的烟火日常，讲述老城改造中的选择与和解，节奏舒缓台词扎实。</p>
+            <div class="card-meta">
+              <span>2026 · 40集</span>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="瓜子影视片库条目《第七码头》悬疑罪案剧的夜色码头场景" loading="lazy" width="600" height="800">
+            <span class="badge">悬疑</span>
+            <span class="rate">8.9</span>
+          </div>
+          <div class="card-body">
+            <h3>第七码头</h3>
+            <p>一桩旧案牵出三层关系网，双线叙事，线索回收干净，适合喜欢推演的观众。</p>
+            <div class="card-meta">
+              <span>2026 · 28集</span>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="古装">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=70" alt="瓜子影视片库条目《云间书院》古装传奇剧的山间云海氛围图" loading="lazy" width="600" height="800">
+            <span class="badge">古装</span>
+            <span class="rate">8.7</span>
+          </div>
+          <div class="card-body">
+            <h3>云间书院</h3>
+            <p>以书院求学为主线的群像故事，重礼仪与成长，服化道考究，画面清透。</p>
+            <div class="card-meta">
+              <span>2025 · 36集</span>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="电影">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=70" alt="瓜子影视片库条目《二〇二六：潮汐》院线电影的银幕与光影" loading="lazy" width="600" height="800">
+            <span class="badge">电影</span>
+            <span class="rate">9.0</span>
+          </div>
+          <div class="card-body">
+            <h3>二〇二六：潮汐</h3>
+            <p>海边小城的父子故事，长镜头与自然光为主，配乐克制，结尾留白有力。</p>
+            <div class="card-meta">
+              <span>2026 · 118分钟</span>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="动漫">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=600&q=70" alt="瓜子影视片库条目《纸鸢纪》动漫国创作品的手绘质感画面" loading="lazy" width="600" height="800">
+            <span class="badge">动漫</span>
+            <span class="rate">8.6</span>
+          </div>
+          <div class="card-body">
+            <h3>纸鸢纪</h3>
+            <p>国风手绘风格，讲述少年修补纸鸢与守护小镇的奇想，适合亲子共看。</p>
+            <div class="card-meta">
+              <span>2025 · 12集</span>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="都市">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=600&q=70" alt="瓜子影视片库条目《晚风咖啡馆》都市情感剧的城市街景" loading="lazy" width="600" height="800">
+            <span class="badge">都市</span>
+            <span class="rate">8.4</span>
+          </div>
+          <div class="card-body">
+            <h3>晚风咖啡馆</h3>
+            <p>单集单故事的轻都市剧，围绕一间街角咖啡馆展开，适合下饭与通勤观看。</p>
+            <div class="card-meta">
+              <span>2025 · 24集</span>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=600&q=70" alt="瓜子影视片库条目《潮声谜案》悬疑罪案剧的海岸线与雾景" loading="lazy" width="600" height="800">
+            <span class="badge">悬疑</span>
+            <span class="rate">8.8</span>
+          </div>
+          <div class="card-body">
+            <h3>潮声谜案</h3>
+            <p>海岛背景的中短篇罪案剧，12集封盘，案件与人物动机贴合现实逻辑。</p>
+            <div class="card-meta">
+              <span>2026 · 12集</span>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="古装">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1531259683007-016a7b628fc3?auto=format&fit=crop&w=600&q=70" alt="瓜子影视片库条目《长安十二时辰记》古装传奇剧的城楼夜色" loading="lazy" width="600" height="800">
+            <span class="badge">古装</span>
+            <span class="rate">9.1</span>
+          </div>
+          <div class="card-body">
+            <h3>长安十二时辰记</h3>
+            <p>时间限定的紧凑叙事，市井群像与城防细节并重，是瓜子影视片库的高分古装之一。</p>
+            <div class="card-meta">
+              <span>2026 · 32集</span>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 热剧榜 -->
+  <section id="charts" aria-labelledby="chartsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Charts</span>
+        <h2 id="chartsTitle">瓜子影视口碑榜：由站内编辑评分与观众讨论热度综合生成</h2>
+        <p>榜单每周更新一次，参考维度包括剧集完成度、人物塑造、台词质量与讨论活跃度。点击爱心可以为你认可的作品投上一票，票数会即时计入本站的观众偏好统计。</p>
+      </div>
+
+      <div class="rank-list" id="rankList">
+        <div class="rank-item">
+          <span class="rank-no top">1</span>
+          <div class="rank-info"><strong>长街灯火</strong><span>都市情感 · 口碑 9.2 · 讨论 12.4万</span></div>
+          <button class="like-btn" type="button" data-count="1284" aria-pressed="false"><span class="heart">❤</span><span class="num">1284</span></button>
+        </div>
+        <div class="rank-item">
+          <span class="rank-no top">2</span>
+          <div class="rank-info"><strong>长安十二时辰记</strong><span>古装传奇 · 口碑 9.1 · 讨论 10.8万</span></div>
+          <button class="like-btn" type="button" data-count="1157" aria-pressed="false"><span class="heart">❤</span><span class="num">1157</span></button>
+        </div>
+        <div class="rank-item">
+          <span class="rank-no">3</span>
+          <div class="rank-info"><strong>二〇二六：潮汐</strong><span>院线电影 · 口碑 9.0 · 讨论 8.6万</span></div>
+          <button class="like-btn" type="button" data-count="986" aria-pressed="false"><span class="heart">❤</span><span class="num">986</span></button>
+        </div>
+        <div class="rank-item">
+          <span class="rank-no">4</span>
+          <div class="rank-info"><strong>第七码头</strong><span>悬疑罪案 · 口碑 8.9 · 讨论 9.1万</span></div>
+          <button class="like-btn" type="button" data-count="902" aria-pressed="false"><span class="heart">❤</span><span class="num">902</span></button>
+        </div>
+        <div class="rank-item">
+          <span class="rank-no">5</span>
+          <div class="rank-info"><strong>潮声谜案</strong><span>悬疑短剧 · 口碑 8.8 · 讨论 6.3万</span></div>
+          <button class="like-btn" type="button" data-count="771" aria-pressed="false"><span class="heart">❤</span><span class="num">771</span></button>
+        </div>
+        <div class="rank-item">
+          <span class="rank-no">6</span>
+          <div class="rank-info"><strong>云间书院</strong><span>古装群像 · 口碑 8.7 · 讨论 5.9万</span></div>
+          <button class="like-btn" type="button" data-count="688" aria-pressed="false"><span class="heart">❤</span><span class="num">688</span></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" class="alt-bg" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">News</span>
+        <h2 id="newsTitle">瓜子影视资讯：剧集动态、档期观察与幕后解析</h2>
+        <p>资讯栏目由瓜子影视编辑部整理，关注国产剧与院线电影的档期变化、创作趋势与幕后故事。每篇内容都附有要点提炼，方便快速阅读；你也可以复制链接分享给同好。</p>
+      </div>
+
+      <div class="news-grid">
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=800&q=70" alt="瓜子影视资讯配图：冬季剧集档期讨论与看片会现场" loading="lazy" width="800" height="450">
+          <div class="news-body">
+            <time datetime="2026-12-03">2026年12月3日</time>
+            <h3>冬季剧集档期观察：现实题材为何持续升温</h3>
+            <p>进入十二月，多部现实题材剧集陆续定档。瓜子影视整理了三类高频出现的叙事路径——家庭关系、职业成长与城市更新，并分析了观众审美从强设定向生活质感转移的原因。</p>
+            <div class="news-actions">
+              <button class="mini-btn copy-btn" type="button" data-link="#news">复制链接</button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="瓜子影视资讯配图：电影院放映厅内景与屏幕光" loading="lazy" width="800" height="450">
+          <div class="news-body">
+            <time datetime="2026-12-01">2026年12月1日</time>
+            <h3>院线回暖的信号：小成本电影如何靠口碑长线放映</h3>
+            <p>年底档期里，几部投资体量不大的影片走出了长线曲线。瓜子影视从排片结构、口碑扩散与观众复看率三个角度做了拆解，探讨中小成本作品的机会窗口。</p>
+            <div class="news-actions">
+              <button class="mini-btn copy-btn" type="button" data-link="#news">复制链接</button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="瓜子影视资讯配图：影视配乐录制与舞台灯光氛围" loading="lazy" width="800" height="450">
+          <div class="news-body">
+            <time datetime="2026-11-28">2026年11月28日</time>
+            <h3>配乐与留白：这一年的长镜头为什么更安静了</h3>
+            <p>越来越多创作者选择减少配乐、保留环境声。瓜子影视采访了三位从业者，聊到现场收音、表演节奏与观众耐受度之间的关系，也谈到技术门槛下降后的创作习惯变化。</p>
+            <div class="news-actions">
+              <button class="mini-btn copy-btn" type="button" data-link="#news">复制链接</button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 追剧指南 -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Guide</span>
+        <h2 id="guideTitle">瓜子影视追剧指南：从筛选到片单，把时间花在值得的剧上</h2>
+        <p>片库条目多，选择成本也高。瓜子影视把常见的选剧流程拆成四步，配合题材标签与口碑分，帮助你在十分钟内确定本周的观看计划。以下方法同样适用于电影与动漫栏目。</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="feature-list">
+          <div class="feature">
+            <span class="dot">01</span>
+            <div>
+              <strong>先定题材，再看口碑</strong>
+              <span>在片库用题材标签收窄范围，例如「悬疑」「都市」「古装」，再从评分与集数判断投入成本。瓜子影视的评分不只看平均分，还会标注样本量与更新状态。</span>
+            </div>
+          </div>
+          <div class="feature">
+            <span class="dot">02</span>
+            <div>
+              <strong>用一句话看点判断匹配度</strong>
+              <span>每个条目下方的一句话看点会说明叙事重心与情绪基调，避免只看海报误判风格。看完看点，再看演员阵容与导演过往作品，判断一致性。</span>
+            </div>
+          </div>
+          <div class="feature">
+            <span class="dot">03</span>
+            <div>
+              <strong>建立三档片单</strong>
+              <span>瓜子影视建议把待看内容分成「通勤碎片」「周末连刷」「亲子共看」三档。按时间场景分配，比按热度堆列表更容易真正看完。</span>
+            </div>
+          </div>
+          <div class="feature">
+            <span class="dot">04</span>
+            <div>
+              <strong>看完留一条记录</strong>
+              <span>用收藏状态与点赞记录自己的偏好轨迹，三个月后回看会很清楚自己的口味边界。这也是瓜子影视榜单数据的重要来源之一。</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="about-card">
+          <h3>本周推荐片单</h3>
+          <p style="font-size:.9rem;color:var(--ink-2)">针对不同观看场景，瓜子影视编辑组挑选了以下组合，均已通过片库口碑校验：</p>
+          <div class="feature-list">
+            <div class="feature">
+              <span class="dot">通</span>
+              <div><strong>通勤碎片</strong><span>《晚风咖啡馆》24集短故事，单集独立，适合早晚通勤。</span></div>
+            </div>
+            <div class="feature">
+              <span class="dot">周</span>
+              <div><strong>周末连刷</strong><span>《第七码头》28集，线索密集，适合连续观看并做观后讨论。</span></div>
+            </div>
+            <div class="feature">
+              <span class="dot">亲</span>
+              <div><strong>亲子共看</strong><span>《纸鸢纪》12集国风动画，画面温和，主题聚焦守护与成长。</span></div>
+            </div>
+          </div>
+          <p style="margin-top:1rem;font-size:.86rem;color:var(--muted)">提示：以上片单由瓜子影视编辑维护，可随时按题材标签替换为「古装传奇」或「院线电影」组合。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">瓜子影视常见问题</h2>
+        <p>关于片库筛选、口碑评分、收藏与榜单，这里汇总了使用过程中最常被问到的问题。点击标题即可展开或收起答案。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">瓜子影视的片库评分是怎么来的？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>口碑分由瓜子影视编辑评分与观众互动数据共同构成，同时参考剧集完成度、人物塑造与台词质量等维度。样本量较小的新剧会在评分旁标注参考区间，避免单点数据误导选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">标签筛选和顶部搜索有什么区别？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>标签筛选用于按题材浏览，适合还没有明确目标的探索；搜索框支持按剧名或题材关键词定位，适合已有目标时的快速查找。两者可以配合使用，先搜索再筛选能进一步收窄结果。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和点赞会被保存吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>在瓜子影视页面上，收藏与点赞会立即给出可见的状态变化，用于标记你的临时偏好；刷新页面后状态会重置，这是为了保持浏览体验清爽。你可以通过复制链接把感兴趣条目分享给朋友，再共同讨论。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">榜单多久更新一次，依据是什么？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>瓜子影视口碑榜每周更新一次，综合编辑评分、观众点赞数与讨论活跃度排序。榜单不做永久固定，新剧上线或讨论热度变化时，位次会随数据浮动，因此更接近当下的观看参考。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何向瓜子影视推荐一部作品？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以通过页面底部的联系邮箱提交作品名称、类型与推荐理由。瓜子影视编辑组会核对基础信息与播出状态，确认无误后安排进入片库或资讯栏目进行介绍。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section aria-label="订阅瓜子影视更新">
+    <div class="container">
+      <div class="subscribe">
+        <div>
+          <h2>订阅瓜子影视每周更新</h2>
+          <p>每周一封邮件，包含片库新增条目、口碑榜变化与两篇编辑精选资讯。输入邮箱即可获得前端即时反馈。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" autocomplete="email">
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+          <span class="sub-msg" id="subMsg" aria-live="polite"></span>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" aria-label="页脚">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <span class="footer-logo">瓜子影视</span>
+        <p>瓜子影视专注中文影视内容整理与推荐，覆盖片库、口碑榜、影视资讯与追剧指南，让每一次观看选择都有依据。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <a href="#library">片库筛选</a>
+        <a href="#charts">口碑热剧榜</a>
+        <a href="#news">影视资讯</a>
+        <a href="#guide">追剧指南</a>
+      </div>
+      <div>
+        <h4>热门题材</h4>
+        <a href="#library">都市情感</a>
+        <a href="#library">悬疑罪案</a>
+        <a href="#library">古装传奇</a>
+        <a href="#library">动漫国创</a>
+      </div>
+      <div>
+        <h4>关于与联系</h4>
+        <a href="#faq">常见问题</a>
+        <a href="#guide">使用指南</a>
+        <a href="mailto:editor@guazi-yingshi.example">投稿与建议</a>
+        <a href="#top">回到页面顶部</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 瓜子影视 · 中文影视内容平台</span>
+      <span>页面内容为示例展示，图片来自第三方图片服务</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if (e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 标签筛选 */
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#filmGrid .card'));
+  var grid = document.getElementById('filmGrid');
+  var emptyTip = document.createElement('div');
+  emptyTip.className = 'empty-tip';
+  emptyTip.textContent = '当前筛选条件下暂无条目，试试切换到「全部」或其他题材标签。';
+
+  function applyFilter(cat){
+    var shown = 0;
+    cards.forEach(function(card){
+      var match = (cat === 'all') || card.getAttribute('data-cat') === cat;
+      card.style.display = match ? '' : 'none';
+      if (match) shown++;
+    });
+    if (shown === 0){
+      if (!grid.contains(emptyTip)) grid.appendChild(emptyTip);
+    } else if (grid.contains(emptyTip)){
+      grid.removeChild(emptyTip);
+    }
+    tags.forEach(function(t){
+      var active = t.getAttribute('data-filter') === cat;
+      t.classList.toggle('active', active);
+      t.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+  }
+  tags.forEach(function(tag){
+    tag.addEventListener('click', function(){
+      applyFilter(tag.getAttribute('data-filter'));
+    });
+  });
+
+  /* 搜索前端过滤 + 提示 */
+  var searchInput = document.getElementById('searchInput');
+  var searchTip = document.getElementById('searchTip');
+
+  function doSearch(raw){
+    var q = (raw || '').trim().toLowerCase();
+    if (!q){
+      searchTip.innerHTML = '';
+      searchTip.classList.remove('show');
+      cards.forEach(function(c){ c.style.display = ''; });
+      if (grid.contains(emptyTip)) grid.removeChild(emptyTip);
+      return;
+    }
+    var matched = [];
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var hit = text.indexOf(q) > -1;
+      card.style.display = hit ? '' : 'none';
+      if (hit) matched.push(card.querySelector('h3').textContent);
+    });
+    if (matched.length === 0){
+      if (!grid.contains(emptyTip)) grid.appendChild(emptyTip);
+    } else if (grid.contains(emptyTip)){
+      grid.removeChild(emptyTip);
+    }
+    searchTip.innerHTML = '';
+    if (matched.length){
+      matched.slice(0,5).forEach(function(name){
+        var li = document.createElement('li');
+        li.textContent = '匹配到：' + name;
+        searchTip.appendChild(li);
+      });
+    } else {
+      var li = document.createElement('li');
+      li.textContent = '未找到相关条目，可尝试「悬疑」「古装」等题材词。';
+      searchTip.appendChild(li);
+    }
+    searchTip.classList.add('show');
+  }
+
+  searchInput.addEventListener('input', function(){ doSearch(this.value); });
+  searchInput.addEventListener('focus', function(){ if (this.value.trim()) doSearch(this.value); });
+  document.addEventListener('click', function(e){
+    if (!e.target.closest('.search-wrap')){
+      searchTip.classList.remove('show');
+    }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var numEl = btn.querySelector('.num');
+      var current = parseInt(numEl.textContent, 10) || base;
+      numEl.textContent = on ? (current + 1) : Math.max(base, current - 1);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '已为这部作品投上一票' : '已取消投票');
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏清单' : '已移出收藏清单');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = location.origin + location.pathname + (btn.getAttribute('data-link') || '');
+      function fallback(){
+        var ta = document.createElement('textarea');
+        ta.value = link;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch(e){}
+        document.body.removeChild(ta);
+        showToast('链接已复制，可分享给同好');
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制，可分享给同好');
+        }).catch(fallback);
+      } else {
+        fallback();
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单反馈 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if (!ok){
+      subMsg.style.color = '#ff9d92';
+      subMsg.textContent = '请填写有效的邮箱地址后再提交。';
+      subEmail.focus();
+      return;
+    }
+    subMsg.style.color = '#8fe3b0';
+    subMsg.textContent = '订阅成功，我们会在每周五发送瓜子影视更新。';
+    subEmail.value = '';
+    showToast('已提交订阅，感谢关注瓜子影视');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if (window.pageYOffset > 420){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 导航高亮（滚动时） */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.pageYOffset + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if (sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      if (i === idx) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+  }, { passive: true });
+})();
+</script>
+</body>
+  </html>
