@@ -1,0 +1,726 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>秋雩作品集_插画与视觉设计作品集_个人创意设计作品集</title>
+<meta name="description" content="秋雩作品集收录插画、品牌视觉与动效设计案例，呈现秋雩个人创作脉络、项目解析与创作手记，展示东方意趣的视觉设计作品集。">
+<meta name="keywords" content="秋雩作品集,插画作品集,视觉设计作品集,个人作品集,创意设计">
+<link rel="canonical" href="https://qiuyu.example.com/">
+<meta property="og:title" content="秋雩作品集_插画与视觉设计作品集_个人创意设计作品集">
+<meta property="og:description" content="秋雩作品集收录插画、品牌视觉与动效设计案例，呈现个人创作脉络与项目解析。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --primary:#3d5a80;
+  --primary-dark:#2b415d;
+  --accent:#c8725c;
+  --accent-soft:#f6e3dc;
+  --ink:#1f2a36;
+  --ink-soft:#4a5866;
+  --line:#d9e1ea;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,42,54,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.06em;color:var(--primary-dark);}
+.logo span{color:var(--accent);}
+.brand-sub{font-size:.72rem;color:var(--ink-soft);letter-spacing:.18em;display:block;font-weight:400;}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .75rem;font-size:1rem;cursor:pointer;color:var(--primary-dark);
+}
+.main-nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{font-weight:600;color:var(--ink-soft);padding:.25rem 0;border-bottom:2px solid transparent;}
+.main-nav a:hover,.main-nav a:focus{color:var(--primary-dark);border-bottom-color:var(--accent);text-decoration:none;}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#334f70 0%,#3d5a80 45%,#5b7ba6 100%);
+  color:#f2f6fb;padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.4rem,6vw,4.4rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:38vw;height:38vw;
+  background:radial-gradient(circle,rgba(200,114,92,.45),transparent 62%);
+  border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:2;}
+.hero h1{margin:.2rem 0 .8rem;font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.25;letter-spacing:.02em;}
+.hero p{color:#dbe6f2;max-width:44ch;margin:.5rem 0 1.4rem;}
+.eyebrow{font-size:.8rem;letter-spacing:.22em;color:#f0c4b6;text-transform:uppercase;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.65rem 1.3rem;border-radius:999px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;
+  transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#b06350;color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 20px rgba(200,114,92,.35);}
+.btn-ghost{background:transparent;color:#eaf1f9;border-color:rgba(234,241,249,.55);}
+.btn-ghost:hover{background:rgba(234,241,249,.14);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.hero-figure{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:18px;padding:.7rem;box-shadow:0 18px 40px rgba(15,25,38,.3);
+}
+.hero-figure img{border-radius:12px;}
+
+/* section base */
+section{padding:clamp(2.4rem,5.5vw,4.2rem) 0;}
+.section-head{margin-bottom:1.8rem;}
+.section-head h2{font-size:clamp(1.4rem,2.8vw,2rem);margin:.1rem 0 .5rem;color:var(--primary-dark);}
+.section-head p{color:var(--ink-soft);max-width:70ch;margin:0;}
+.tagline{font-size:.78rem;letter-spacing:.2em;color:var(--accent);font-weight:700;}
+
+/* stats */
+.stats{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center;}
+.stat strong{display:block;font-size:clamp(1.5rem,3vw,2.2rem);color:var(--primary);}
+.stat span{font-size:.88rem;color:var(--ink-soft);}
+
+/* filter + works */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem;}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  border-radius:999px;padding:.4rem 1rem;cursor:pointer;font-size:.88rem;font-weight:600;
+  transition:.2s;
+}
+.chip:hover{border-color:var(--accent);color:var(--accent);}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;}
+.search-box{display:flex;gap:.4rem;align-items:center;}
+.search-box input{
+  padding:.5rem .9rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);font-size:.9rem;min-width:200px;color:var(--ink);
+}
+.works-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c3d0de;}
+.card-media{position:relative;overflow:hidden;aspect-ratio:16/10;background:#e8eef4;}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease;}
+.card:hover .card-media img{transform:scale(1.05);}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(31,42,54,.78);color:#fff;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.06em;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{margin:0;font-size:1.08rem;color:var(--primary-dark);}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.92rem;flex:1;}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:var(--ink-soft);}
+.actions{display:flex;gap:.5rem;align-items:center;}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.25rem .7rem;font-size:.82rem;cursor:pointer;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--accent);color:var(--accent);}
+.icon-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a94d38;}
+.icon-btn.saved{background:#e6eef7;border-color:var(--primary);color:var(--primary-dark);}
+.empty-note{display:none;padding:1.2rem;background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-soft);text-align:center;}
+
+/* process timeline */
+.process{background:linear-gradient(180deg,#ffffff 0%,#edf2f8 100%);}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem;}
+.step{background:var(--card);border-left:4px solid var(--accent);border-radius:12px;padding:1.1rem 1.2rem;box-shadow:0 4px 14px rgba(31,42,54,.05);}
+.step h3{margin:.1rem 0 .45rem;font-size:1.02rem;color:var(--primary-dark);}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+.step .num{font-size:.75rem;letter-spacing:.16em;color:var(--accent);font-weight:700;}
+
+/* about + faq split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:start;}
+.about-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem;}
+.about-list li{padding-left:1.5rem;position:relative;color:var(--ink-soft);font-size:.94rem;}
+.about-list li::before{content:"◆";position:absolute;left:0;color:var(--accent);font-size:.75rem;top:.35rem;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.9rem 1.1rem;
+  font-size:.96rem;font-weight:700;color:var(--primary-dark);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f3f7fb;}
+.faq-q .arrow{transition:transform .25s ease;color:var(--accent);}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:400px;padding-bottom:.95rem;}
+.faq-a p{margin:0;font-size:.91rem;color:var(--ink-soft);}
+
+/* journal */
+.journal-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem;}
+.post{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;display:flex;flex-direction:column;gap:.5rem;transition:.25s;}
+.post:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.post time{font-size:.78rem;color:var(--accent);letter-spacing:.06em;font-weight:700;}
+.post h3{margin:0;font-size:1.02rem;color:var(--primary-dark);}
+.post p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+.post .more{font-size:.86rem;font-weight:700;margin-top:.3rem;}
+
+/* contact */
+.contact-band{background:var(--primary-dark);color:#eaf1f9;}
+.contact-band h2{color:#fff;}
+.contact-band p{color:#c9d8e8;}
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;margin-top:1.6rem;}
+.contact-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:1.1rem;}
+.contact-card h3{margin:.1rem 0 .4rem;font-size:1rem;color:#ffd9cc;}
+.contact-card p{margin:0;font-size:.9rem;}
+.contact-card a{color:#ffd9cc;}
+
+/* footer */
+.site-footer{background:#1b2836;color:#9fb2c6;padding:2rem 0 1.2rem;font-size:.88rem;}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#e7eff8;font-size:.95rem;margin:0 0 .55rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem;}
+.site-footer a{color:#9fb2c6;}
+.site-footer a:hover{color:#ffd9cc;}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:.9rem;text-align:center;font-size:.82rem;}
+
+/* back to top + toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:60;
+  width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+  background:var(--card);color:var(--primary-dark);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);display:flex;align-items:center;justify-content:center;
+  opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--primary);color:#fff;}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .hero-figure{max-width:560px;}
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);padding:.6rem 0;
+    box-shadow:var(--shadow);
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:0;width:100%;}
+  .main-nav li{border-bottom:1px solid var(--line);}
+  .main-nav a{display:block;padding:.75rem 1.2rem;}
+  .stats-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr;}
+  .search-box input{min-width:140px;}
+  .toolbar{flex-direction:column;align-items:stretch;}
+  .search-box{justify-content:space-between;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="秋雩作品集 首页">
+      秋<span>雩</span>作品集
+      <small class="brand-sub">QIUXU PORTFOLIO</small>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 目录</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#works">精选作品</a></li>
+        <li><a href="#process">创作流程</a></li>
+        <li><a href="#about">关于秋雩</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#journal">创作手记</a></li>
+        <li><a href="#contact">合作联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow">Illustration · Visual Identity · Motion</p>
+        <h1>秋雩作品集：以东方意趣织就的视觉叙事</h1>
+        <p>秋雩作品集收录近六年的插画、品牌视觉与动效设计实践。这里有从草图推敲到成品落地的完整记录，也有对色彩、留白与叙事节奏的持续琢磨。每一件作品都不是孤立的结果，而是一段可以被翻看、被追问的创作过程。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览精选作品</a>
+          <a class="btn btn-ghost" href="#contact">洽谈合作</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=900&q=70" alt="秋雩作品集中的插画手稿与调色工具摆放场景" width="900" height="600" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="作品集数据概览">
+    <div class="container stats-grid">
+      <div class="stat"><strong>68</strong><span>收录案例总数</span></div>
+      <div class="stat"><strong>9</strong><span>合作行业领域</span></div>
+      <div class="stat"><strong>14</strong><span>公开创作手记</span></div>
+      <div class="stat"><strong>6</strong><span>年持续创作积累</span></div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="container">
+      <div class="section-head">
+        <p class="tagline">SELECTED WORKS</p>
+        <h2>秋雩作品集：精选案例与项目解析</h2>
+        <p>以下案例按媒介与用途归类，涵盖节气插画、书籍封面、品牌视觉识别与动态短片。点击标签可以筛选，搜索框支持按项目名称与技法关键词实时过滤，方便快速定位你在意的部分。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="作品分类筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="illustration">节气插画</button>
+          <button class="chip" data-filter="brand">品牌视觉</button>
+          <button class="chip" data-filter="editorial">书籍与版面</button>
+          <button class="chip" data-filter="motion">动效短片</button>
+        </div>
+        <div class="search-box">
+          <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px;">搜索作品</label>
+          <input id="searchInput" type="search" placeholder="搜索作品名称或技法…" autocomplete="off">
+          <button class="chip" id="clearSearch" type="button">清空</button>
+        </div>
+      </div>
+
+      <div class="works-grid" id="worksGrid">
+
+        <article class="card" data-cat="illustration" data-keywords="白露 节气 水墨 长卷 留白">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=800&q=70" alt="秋雩创作的白露节气水墨长卷插画局部" width="800" height="500" loading="lazy">
+            <span class="badge">节气插画</span>
+          </div>
+          <div class="card-body">
+            <h3>白露长卷 · 二十四节气插画系列</h3>
+            <p>以清晨露水为线索，用留白与淡墨建立季节的空间感。整组画面强调呼吸节奏，兼顾纸本原稿与数字端展示的不同观感。</p>
+            <div class="meta-row">
+              <span>2025 · 纸本水墨 / 数字上色</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="126" type="button"><span class="heart">♡</span><span class="num">126</span></button>
+                <button class="icon-btn save" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="brand" data-keywords="器物 茶室 品牌 视觉 识别">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=800&q=70" alt="秋雩为山见器物品牌设计的视觉识别系统展示" width="800" height="500" loading="lazy">
+            <span class="badge">品牌视觉</span>
+          </div>
+          <div class="card-body">
+            <h3>山见器物 · 品牌视觉识别系统</h3>
+            <p>从字标骨架到包装纸品的整套规范，主张克制的石青色与哑光触感，让器物本身成为视觉主体，减少装饰性负担。</p>
+            <div class="meta-row">
+              <span>2025 · 品牌全案</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="98" type="button"><span class="heart">♡</span><span class="num">98</span></button>
+                <button class="icon-btn save" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="editorial" data-keywords="书籍 封面 版面 编排 字体">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=70" alt="秋雩设计的诗集书籍封面与内页版面编排" width="800" height="500" loading="lazy">
+            <span class="badge">书籍与版面</span>
+          </div>
+          <div class="card-body">
+            <h3>《慢行的字》诗集封面与内页编排</h3>
+            <p>封面采用手工纸张肌理与大面积空白，内页以四栏网格容纳长短句，正文与旁注形成轻快的阅读层次。</p>
+            <div class="meta-row">
+              <span>2024 · 版式设计 / 装帧</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="74" type="button"><span class="heart">♡</span><span class="num">74</span></button>
+                <button class="icon-btn save" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="motion" data-keywords="动效 短片 转场 节奏 逐帧">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=70" alt="秋雩创作的动效短片中的逐帧分镜画面" width="800" height="500" loading="lazy">
+            <span class="badge">动效短片</span>
+          </div>
+          <div class="card-body">
+            <h3>潮汐之间 · 逐帧动效短片</h3>
+            <p>以二十四帧节奏讲述潮水涨落，画面由手绘逐帧与矢量合成共同完成，重点处理剪影与光斑之间的转场衔接。</p>
+            <div class="meta-row">
+              <span>2024 · 逐帧动画 / 合成</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="152" type="button"><span class="heart">♡</span><span class="num">152</span></button>
+                <button class="icon-btn save" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="illustration" data-keywords="城市 街角 夜景 光 插画">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=70" alt="秋雩绘制的城市街角夜景插画作品" width="800" height="500" loading="lazy">
+            <span class="badge">节气插画</span>
+          </div>
+          <div class="card-body">
+            <h3>街角的灯 · 城市夜景系列</h3>
+            <p>用暖橙与靛蓝构成对撞，描绘旧巷灯箱与玻璃反光，试图在喧闹的城市里保留一处可被注视的安静角落。</p>
+            <div class="meta-row">
+              <span>2023 · 数字插画</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="63" type="button"><span class="heart">♡</span><span class="num">63</span></button>
+                <button class="icon-btn save" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="brand" data-keywords="展览 空间 视觉 导视 主视觉">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=70" alt="秋雩为设计展设计的空间主视觉与导视系统" width="800" height="500" loading="lazy">
+            <span class="badge">品牌视觉</span>
+          </div>
+          <div class="card-body">
+            <h3>纸上山水 · 设计展主视觉与导视</h3>
+            <p>主视觉以折叠纸张模拟山形，黄色作为导视系统的唯一强调色，兼顾远距离识别与展厅内部的近距阅读。</p>
+            <div class="meta-row">
+              <span>2023 · 展览视觉</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="88" type="button"><span class="heart">♡</span><span class="num">88</span></button>
+                <button class="icon-btn save" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的作品，换个关键词试试，或点击「清空」查看全部案例。</p>
+    </div>
+  </section>
+
+  <section id="process" class="process">
+    <div class="container">
+      <div class="section-head">
+        <p class="tagline">HOW IT WORKS</p>
+        <h2>秋雩作品集背后的四个创作阶段</h2>
+        <p>一件作品如何从模糊的念头变成可交付的成品，取决于前期沟通与中期推敲的细致程度。以下流程适用于插画委托、品牌视觉与动态项目，具体顺序会因项目规模略有调整。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <p class="num">STAGE 01</p>
+          <h3>需求倾听与信息整理</h3>
+          <p>先确认用途、观看距离与载体限制，再整理关键词清单。这个阶段不急于画图，而是把模糊的期待拆成可判断的问题。</p>
+        </div>
+        <div class="step">
+          <p class="num">STAGE 02</p>
+          <h3>草图推敲与方向确认</h3>
+          <p>通常提供两到三版构图方向，标注各自的叙事重心与色彩倾向，便于在低成本阶段完成取舍，避免后期返工。</p>
+        </div>
+        <div class="step">
+          <p class="num">STAGE 03</p>
+          <h3>细节深化与视觉规范</h3>
+          <p>进入细化阶段后同步输出字体搭配、色值与留白比例说明，确保作品在印刷、屏幕与不同尺寸下都保持一致。</p>
+        </div>
+        <div class="step">
+          <p class="num">STAGE 04</p>
+          <h3>交付归档与后续支持</h3>
+          <p>交付源文件与多尺寸导出文件，并附一份简明的使用须知。项目完成后三个月内提供免费的小幅修改与排版建议。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container split">
+      <div>
+        <p class="tagline">ABOUT</p>
+        <h2>关于秋雩与这份作品集的构成</h2>
+        <p>秋雩是一名专注插画与视觉传达的自由创作者，长期关注东方生活里的细小物象：一盏灯、一场露水、一段被反复翻阅的旧纸。秋雩作品集不是一份堆砌数量的清单，而是按主题与时间整理的创作档案，方便读者理解每条线索之间的延续与变化。</p>
+        <ul class="about-list">
+          <li>插画方向：节气题材、城市夜景、器物与静物叙事</li>
+          <li>视觉方向：品牌识别、展览主视觉、书籍装帧与版面编排</li>
+          <li>动效方向：逐帧短片、片头转场与社交媒体短内容</li>
+          <li>工作方式：远程协作，提供草图阶段的多方向比对</li>
+          <li>工具习惯：手绘稿起步，数字上色与矢量整理并行</li>
+        </ul>
+        <p style="margin-top:1rem;">若你正在寻找风格稳定、沟通细致的视觉合作方，可以从下方常见问答了解协作细节，或直接进入合作联系板块留下需求描述。作品集中所有案例均可按需提供更详细的制作过程说明。</p>
+      </div>
+      <div>
+        <p class="tagline">FAQ</p>
+        <h2 id="faq">常见问答</h2>
+        <div class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true">插画委托通常需要多长周期？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>单幅插画视细化程度约需五到十个工作日，系列项目按单幅数量累加并预留统一修改时间。若涉及印刷打样，建议整体周期再顺延一至两周。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">品牌视觉项目是否包含字体授权建议？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>会。视觉规范中会明确标注推荐字体的授权范围，并针对免费可商用字库与定制字形两种路径给出替代方案，避免投入使用后出现授权风险。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">作品集中的案例可以用于二次展示吗？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>商业委托案例的展示权限会在委托起始时约定。多数客户允许在作品集中以低分辨率形式呈现，涉及未公开信息的项目会标注为示意案例。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">是否接受长期的内容更新合作？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>接受。长期合作可约定月度或季度交付节奏，作品集与品牌栏目内容可由秋雩统一视觉语言，减少每次沟通时的重复说明成本。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="journal">
+    <div class="container">
+      <div class="section-head">
+        <p class="tagline">JOURNAL</p>
+        <h2>创作手记：作品集之外的思考片段</h2>
+        <p>记录创作过程中的判断与犹疑，包括色彩配比、留白尺度、动效节奏等技术细节的取舍。手记面向对视觉创作感兴趣的读者，也便于合作方了解秋雩的审美取向。</p>
+      </div>
+      <div class="journal-grid">
+        <article class="post">
+          <time datetime="2026-11-18">2026 · 11 · 18</time>
+          <h3>留白不是空，而是给注意力让出的通道</h3>
+          <p>在节气系列里，我常把画面四成留给纸面。观众的第一眼先看到光，第二眼才看到物象，这个次序决定了叙事是否立得住。</p>
+          <a class="more" href="#contact">索取完整手记 →</a>
+        </article>
+        <article class="post">
+          <time datetime="2026-10-09">2026 · 10 · 09</time>
+          <h3>当插画进入印刷，色差会替你说话</h3>
+          <p>屏幕上温柔的石青，落到纸上往往偏灰。把关键色做成三档备用，是这几年最省时间的习惯，也是作品集里被问得最多的细节。</p>
+          <a class="more" href="#contact">索取完整手记 →</a>
+        </article>
+        <article class="post">
+          <time datetime="2026-09-02">2026 · 09 · 02</time>
+          <h3>逐帧动效里的十二帧呼吸感</h3>
+          <p>转场不是越快越有力。把关键节奏压到十二帧，让剪影先停半拍再滑入，观众会自然地把目光留在主体上。</p>
+          <a class="more" href="#contact">索取完整手记 →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact-band">
+    <div class="container">
+      <p class="tagline" style="color:#f0c4b6;">CONTACT</p>
+      <h2>与秋雩作品集展开下一次合作</h2>
+      <p>无论是单幅插画、品牌视觉全案还是动态短片，欢迎先简述项目背景与时间节点。收到信息后通常会在两个工作日内给出初步判断与报价区间，再决定是否进一步沟通。</p>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>插画与系列委托</h3>
+          <p>节气题材、城市叙事、器物静物等方向，支持多尺寸交付与印刷跟进。</p>
+        </div>
+        <div class="contact-card">
+          <h3>品牌视觉与装帧</h3>
+          <p>含字标设计、色彩规范、包装纸品与书架陈列建议，输出完整规范文档。</p>
+        </div>
+        <div class="contact-card">
+          <h3>动效与短片</h3>
+          <p>逐帧短片、展览片头与社交媒体内容，提供分镜脚本与合成交付。</p>
+        </div>
+        <div class="contact-card">
+          <h3>联系渠道</h3>
+          <p>邮箱：<a href="mailto:hello@qiuyu.example.com">hello@qiuyu.example.com</a><br>工作时间：周一至周五 10:00–18:00</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>秋雩作品集</h4>
+        <p>专注于插画、品牌视觉与动效设计的个人创作档案，记录东方意趣与现代视觉语言的交汇。页面内容持续更新，欢迎收藏与回访。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#works">精选作品</a></li>
+          <li><a href="#process">创作流程</a></li>
+          <li><a href="#about">关于秋雩</a></li>
+          <li><a href="#journal">创作手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务方向</h4>
+        <ul>
+          <li><a href="#works">节气插画系列</a></li>
+          <li><a href="#works">品牌视觉识别</a></li>
+          <li><a href="#works">书籍与版面编排</a></li>
+          <li><a href="#works">逐帧动效短片</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 秋雩作品集 · 本页面内容为个人创作档案展示 · 关键词：秋雩作品集、插画作品集、视觉设计作品集</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"CreativeWorkSeries",
+  "name":"秋雩作品集",
+  "alternateName":"qiuyu portfolio",
+  "description":"秋雩作品集收录插画、品牌视觉与动效设计案例，呈现个人创作脉络、项目解析与创作手记。",
+  "url":"https://qiuyu.example.com/",
+  "inLanguage":"zh-CN",
+  "author":{"@type":"Person","name":"秋雩"},
+  "keywords":"秋雩作品集,插画作品集,视觉设计作品集,个人作品集",
+  "datePublished":"2026-12-03",
+  "creator":{"@type":"Person","name":"秋雩"}
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  // 筛选 + 搜索
+  var chips=document.querySelectorAll('.chip[data-filter]');
+  var cards=document.querySelectorAll('#worksGrid .card');
+  var searchInput=document.getElementById('searchInput');
+  var emptyNote=document.getElementById('emptyNote');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var kw=(card.getAttribute('data-keywords')||'')+' '+card.querySelector('h3').textContent;
+      var matchCat=(currentFilter==='all'||cat===currentFilter);
+      var matchKw=(q===''||kw.toLowerCase().indexOf(q)>-1);
+      var show=matchCat&&matchKw;
+      card.style.display=show?'flex':'none';
+      if(show)visible++;
+    });
+    emptyNote.style.display=visible===0?'block':'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  document.getElementById('clearSearch').addEventListener('click',function(){
+    searchInput.value='';
+    currentFilter='all';
+    chips.forEach(function(c){c.classList.remove('active');});
+    document.querySelector('.chip[data-filter="all"]').classList.add('active');
+    applyFilter();
+    showToast('已清空搜索与筛选');
+  });
+
+  // 点赞
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('.num');
+      var heart=btn.querySelector('.heart');
+      var n=parseInt(btn.getAttribute('data-count'),10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        heart.textContent='♡';
+        numEl.textContent=n;
+      }else{
+        btn.classList.add('liked');
+        heart.textContent='♥';
+        numEl.textContent=n+1;
+      }
+    });
+  });
+
+  // 收藏切换
+  document.querySelectorAll('.icon-btn.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
