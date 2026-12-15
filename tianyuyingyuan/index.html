@@ -1,0 +1,765 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天娯影院免费观看电视剧在线看_天娯影院在线追剧平台_高清电视剧免费观看入口</title>
+<meta name="description" content="天娯影院免费观看电视剧在线看频道，提供都市、悬疑、古装、家庭等热门剧集在线观看入口与追剧指南，片单清晰、播放流畅，随时随地畅享高清电视剧。">
+<meta name="keywords" content="天娯影院,免费观看电视剧,在线看,高清追剧,电视剧片单">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-deep:#123c5a;
+  --brand-light:#3d8fc4;
+  --accent:#e8a13a;
+  --ink:#1c2b36;
+  --ink-soft:#4a5f6e;
+  --line:#dbe6ee;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(24,60,88,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:92%;max-width:1180px;margin:0 auto}
+h1,h2,h3{line-height:1.35;font-weight:700}
+h2{font-size:clamp(1.35rem,2.4vw,1.85rem);color:var(--brand-deep)}
+h3{font-size:1.12rem;color:var(--brand-deep)}
+p{color:var(--ink-soft)}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-size:1.25rem;font-weight:800;color:var(--brand-deep);letter-spacing:.5px}
+.logo-mark{
+  width:38px;height:38px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand-light),var(--brand-deep));
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;
+}
+.nav-links{display:flex;gap:1.4rem;align-items:center;font-size:.95rem}
+.nav-links a{color:var(--ink-soft);padding:.3rem 0;border-bottom:2px solid transparent;transition:.25s}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand);border-bottom-color:var(--brand)}
+.menu-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:9px;
+  width:42px;height:38px;cursor:pointer;font-size:1.1rem;color:var(--brand-deep);
+}
+.menu-toggle:focus-visible{outline:2px solid var(--brand-light);outline-offset:2px}
+.mobile-panel{display:none;border-top:1px solid var(--line);background:#fff}
+.mobile-panel.open{display:block}
+.mobile-panel a{display:block;padding:.75rem 0;border-bottom:1px dashed var(--line);color:var(--ink-soft)}
+.mobile-panel a:last-child{border-bottom:none}
+
+/* ---------- Hero ---------- */
+.hero{
+  background:
+    radial-gradient(1200px 400px at 85% -10%,rgba(61,143,196,.22),transparent 60%),
+    linear-gradient(120deg,#eef6fb 0%,#f7fbfd 55%,#eaf3fa 100%);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2rem,5vw,3.6rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.hero-tag{
+  display:inline-block;font-size:.82rem;letter-spacing:1px;color:var(--brand);
+  background:#e2eff8;border:1px solid #cbe2f1;border-radius:999px;padding:.22rem .8rem;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.6rem,3.6vw,2.6rem);color:var(--brand-deep);margin-bottom:1rem}
+.hero h1 span{color:var(--brand-light)}
+.hero p{font-size:1rem;margin-bottom:1.4rem;max-width:36rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.62rem 1.4rem;border-radius:10px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.25s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 4px 14px rgba(31,95,139,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);transform:translateY(-1px)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:#bcd8ea}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);background:#f0f7fc}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{font-size:.82rem;color:var(--ink-soft);padding:.55rem .8rem;background:#fff}
+
+/* ---------- Section base ---------- */
+section{padding:clamp(2.2rem,5vw,3.4rem) 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.sec-head p{font-size:.95rem;max-width:44rem}
+.sec-kicker{font-size:.8rem;letter-spacing:2px;color:var(--brand-light);font-weight:700;text-transform:uppercase;margin-bottom:.35rem}
+
+/* ---------- Cards ---------- */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 10px rgba(24,60,88,.04);
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd8ea}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-meta{display:flex;gap:.5rem;flex-wrap:wrap;font-size:.75rem}
+.chip{background:#eaf3fa;color:var(--brand);border-radius:999px;padding:.12rem .6rem;border:1px solid #d3e6f3}
+.card-body p{font-size:.9rem;flex:1}
+.card-foot{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:.6rem;margin-top:.3rem}
+.like-btn{
+  border:1px solid #d3e6f3;background:#f7fbfe;color:var(--brand);border-radius:999px;
+  padding:.18rem .68rem;font-size:.8rem;cursor:pointer;transition:.2s;
+}
+.like-btn:hover{border-color:var(--brand-light)}
+.like-btn.liked{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* ---------- Filter ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem}
+.filter-btn{
+  border:1px solid #cbe2f1;background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.35rem 1rem;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand-light);color:var(--brand)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-empty{display:none;padding:1.6rem;text-align:center;color:var(--ink-soft);border:1px dashed #cbe2f1;border-radius:var(--radius);background:#fff}
+
+/* ---------- Feature / split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:#fff}
+.split img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.split ul{margin-top:1rem;display:grid;gap:.65rem}
+.split li{position:relative;padding-left:1.5rem;font-size:.95rem;color:var(--ink-soft)}
+.split li::before{
+  content:"";position:absolute;left:0;top:.62em;width:.55rem;height:.55rem;border-radius:50%;
+  background:var(--accent);
+}
+
+/* ---------- Stats ---------- */
+.stats{background:linear-gradient(135deg,var(--brand-deep),#1d5075);color:#fff;border-radius:var(--radius);padding:2rem 1.5rem}
+.stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1.4rem;text-align:center}
+.stat-num{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:800;color:#ffd79a}
+.stat-label{font-size:.88rem;color:#cfe3f1}
+
+/* ---------- Steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.2rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.2rem;
+  position:relative;transition:.25s;
+}
+.step:hover{border-color:#bcd8ea;box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:1.7rem;font-weight:800;color:#cfe3f1;display:block;margin-bottom:.4rem;
+}
+.step h3{margin-bottom:.4rem}
+.step p{font-size:.9rem}
+
+/* ---------- FAQ ---------- */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--brand-deep);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:#f7fbfe}
+.faq-q .ico{flex:0 0 auto;transition:transform .25s;color:var(--brand-light)}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+.faq-a p{font-size:.92rem}
+
+/* ---------- CTA ---------- */
+.cta{
+  background:linear-gradient(120deg,#eaf3fa,#f7fbfd);
+  border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.6rem,4vw,2.6rem);display:flex;flex-wrap:wrap;gap:1.4rem;
+  align-items:center;justify-content:space-between;
+}
+.cta h2{margin-bottom:.4rem}
+.cta p{max-width:36rem;font-size:.95rem}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#123c5a;color:#cfe3f1;margin-top:2rem;padding:2.6rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer p{color:#a9c7db;font-size:.87rem}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#bfd9ea;transition:.2s}
+.site-footer a:hover,.site-footer a:focus-visible{color:#ffd79a}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#9dbdd3}
+
+/* ---------- Back to top ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:60;
+  width:44px;height:44px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 6px 18px rgba(18,60,90,.35);
+  opacity:0;pointer-events:none;transition:.3s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+
+/* ---------- Toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#123c5a;color:#fff;padding:.6rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:0 8px 24px rgba(18,60,90,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .split{grid-template-columns:1fr;gap:1.4rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .nav-links{display:none}
+  .menu-toggle{display:block}
+  .card-grid{grid-template-columns:1fr 1fr;gap:1rem}
+  .card-body{padding:.85rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  .cta{flex-direction:column;align-items:flex-start}
+  .stats{padding:1.5rem 1rem}
+}
+@media (max-width:520px){
+  .card-grid{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="天娯影院首页">
+      <span class="logo-mark" aria-hidden="true">天</span>
+      天娯影院
+    </a>
+    <nav class="nav-links" aria-label="主导航">
+      <a href="#about">平台简介</a>
+      <a href="#drama">热播剧集</a>
+      <a href="#guide">追剧指南</a>
+      <a href="#steps">观看步骤</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobilePanel" aria-label="展开导航菜单">☰</button>
+  </div>
+  <div class="mobile-panel" id="mobilePanel">
+    <div class="wrap">
+      <a href="#about">平台简介</a>
+      <a href="#drama">热播剧集</a>
+      <a href="#guide">追剧指南</a>
+      <a href="#steps">观看步骤</a>
+      <a href="#faq">常见问题</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag">高清剧集 · 在线追剧</span>
+        <h1>天娯影院免费观看电视剧在线看，随时随地打开就能追</h1>
+        <p>天娯影院专注电视剧在线观看体验，把都市情感、悬疑推理、古装传奇、家庭生活等剧集按主题整理成清晰片单，省去反复搜索的麻烦。想免费观看电视剧在线看，先从一份靠谱的剧集目录开始。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#drama">浏览热播剧集</a>
+          <a class="btn btn-ghost" href="#guide">查看追剧指南</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=1000&q=70" alt="夜晚客厅大屏播放电视剧，天娯影院在线观看场景">
+        <figcaption>大屏与小屏同步，天娯影院的电视剧片单随时可查。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker">About</div>
+          <h2>天娯影院是什么样的电视剧观看平台</h2>
+        </div>
+        <p>我们围绕“免费观看电视剧在线看”这一核心需求，把剧集信息、类型标签、观看入口与追剧节奏整理清楚，让每一次打开页面都更接近想看的剧。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>以剧集为中心的清晰目录</h3>
+          <p>天娯影院的页面结构围绕电视剧本身展开：一部剧的基本信息、类型归属、剧情方向、适合的观看场景与推荐人群都会被整理成简短说明。用户不必在大量无关内容里翻找，通过类型标签与片单就能快速判断是否合口味。</p>
+          <ul>
+            <li>按都市、悬疑、古装、家庭四大方向归类剧集</li>
+            <li>每部剧集提供类型标签与观看提示</li>
+            <li>片单持续更新，兼顾话题新剧与口碑旧作</li>
+            <li>页面阅读与播放入口分开，找剧和看剧都轻松</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=70" alt="大屏幕电视与沙发构成的家庭电视剧观看环境">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Drama cards with filter & like -->
+  <section id="drama" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker">Drama List</div>
+          <h2>天娯影院热播电视剧片单</h2>
+        </div>
+        <p>点击类型标签可快速筛选。片单文字为剧集方向介绍，方便你在免费观看电视剧在线看之前先了解故事气质。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="剧集类型筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="都市">都市情感</button>
+        <button class="filter-btn" data-filter="悬疑">悬疑推理</button>
+        <button class="filter-btn" data-filter="古装">古装传奇</button>
+        <button class="filter-btn" data-filter="家庭">家庭生活</button>
+      </div>
+
+      <div class="card-grid" id="dramaGrid">
+        <article class="card" data-type="都市">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="都市夜色中的写字楼，对应天娯影院都市情感剧《长街灯火》">
+          <div class="card-body">
+            <div class="card-meta"><span class="chip">都市情感</span><span class="chip">40集</span></div>
+            <h3>长街灯火</h3>
+            <p>以城市更新为背景，讲述三代人在老街区改造中的选择与和解。节奏舒缓，适合下班后连看两集放松心情。</p>
+            <div class="card-foot">
+              <span>口碑推荐</span>
+              <button class="like-btn" type="button" data-count="286">♡ 286</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="悬疑">
+          <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=700&q=70" alt="雨夜街道霓虹倒影，对应天娯影院悬疑剧《第七码头》">
+          <div class="card-body">
+            <div class="card-meta"><span class="chip">悬疑推理</span><span class="chip">24集</span></div>
+            <h3>第七码头</h3>
+            <p>港口小城连环线索层层递进，调查视角与市民视角双线并行。适合喜欢推理细节的观众逐帧追看。</p>
+            <div class="card-foot">
+              <span>话题新剧</span>
+              <button class="like-btn" type="button" data-count="412">♡ 412</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="古装">
+          <img src="https://images.unsplash.com/photo-1533109721025-d1ae7ee7c1e1?auto=format&fit=crop&w=700&q=70" alt="古建筑飞檐与晨光，对应天娯影院古装传奇剧《青瓦长歌》">
+          <div class="card-body">
+            <div class="card-meta"><span class="chip">古装传奇</span><span class="chip">36集</span></div>
+            <h3>青瓦长歌</h3>
+            <p>以手艺人家族兴衰为线索，服化道与场景细节扎实。剧情偏向群像成长，适合全家人一起观看。</p>
+            <div class="card-foot">
+              <span>制作精良</span>
+              <button class="like-btn" type="button" data-count="335">♡ 335</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="家庭">
+          <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=700&q=70" alt="餐桌旁家人交谈的温馨场景，对应天娯影院家庭生活剧《周末的餐桌》">
+          <div class="card-body">
+            <div class="card-meta"><span class="chip">家庭生活</span><span class="chip">30集</span></div>
+            <h3>周末的餐桌</h3>
+            <p>围绕一张饭桌展开的家庭日常，每集一个生活议题。台词自然，适合与家人边看边聊。</p>
+            <div class="card-foot">
+              <span>温和治愈</span>
+              <button class="like-btn" type="button" data-count="198">♡ 198</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="都市">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=700&q=70" alt="明亮办公空间中的团队讨论，对应天娯影院都市情感剧《重启的提案》">
+          <div class="card-body">
+            <div class="card-meta"><span class="chip">都市情感</span><span class="chip">32集</span></div>
+            <h3>重启的提案</h3>
+            <p>聚焦职场转型与团队协作，把项目推进中的取舍讲得具体。适合正在做职业规划的观众。</p>
+            <div class="card-foot">
+              <span>职场向</span>
+              <button class="like-btn" type="button" data-count="241">♡ 241</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="悬疑">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="暗调电影院座椅与银幕光线，对应天娯影院悬疑剧《无声放映》">
+          <div class="card-body">
+            <div class="card-meta"><span class="chip">悬疑推理</span><span class="chip">20集</span></div>
+            <h3>无声放映</h3>
+            <p>老影院修复过程中发现旧胶片，引出跨越多年的一段往事。画面质感突出，适合夜间观看。</p>
+            <div class="card-foot">
+              <span>短剧优选</span>
+              <button class="like-btn" type="button" data-count="367">♡ 367</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="古装">
+          <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=700&q=70" alt="山间古道与远山云雾，对应天娯影院古装传奇剧《山外有城》">
+          <div class="card-body">
+            <div class="card-meta"><span class="chip">古装传奇</span><span class="chip">34集</span></div>
+            <h3>山外有城</h3>
+            <p>边地商路与家国故事交织，人物关系清晰。外景取景开阔，适合喜欢慢节奏长剧的观众。</p>
+            <div class="card-foot">
+              <span>外景大片</span>
+              <button class="like-btn" type="button" data-count="276">♡ 276</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="家庭">
+          <img src="https://images.unsplash.com/photo-1516307365426-bea591f05011?auto=format&fit=crop&w=700&q=70" alt="厨房里准备的餐食与温暖灯光，对应天娯影院家庭生活剧《小院烟火》">
+          <div class="card-body">
+            <div class="card-meta"><span class="chip">家庭生活</span><span class="chip">28集</span></div>
+            <h3>小院烟火</h3>
+            <p>邻里之间的互助与摩擦，内容贴近日常。每集篇幅不长，适合通勤时在线看一集。</p>
+            <div class="card-foot">
+              <span>生活流</span>
+              <button class="like-btn" type="button" data-count="152">♡ 152</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="filter-empty" id="filterEmpty">该类型下暂时没有更多剧集，换个标签看看吧。</div>
+    </div>
+  </section>
+
+  <!-- Guide / article -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker">Guide</div>
+          <h2>免费观看电视剧在线看的实用追剧指南</h2>
+        </div>
+        <p>选剧、排期、观看设备与节奏管理，是长期在线看剧最值得先解决的四件事。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=900&q=70" alt="手机与平板同时播放剧集，天娯影院在线观看的多设备追剧方式">
+        </figure>
+        <div>
+          <h3>先定类型，再定节奏</h3>
+          <p>在线看剧最容易出现的问题是“打开就不知道看什么”。建议先按类型缩小范围：想轻松就选家庭生活剧，想动脑就选悬疑推理剧，想找话题感就选都市情感剧。确定类型后，再从片单里挑一部集数适中的剧集试看。</p>
+          <ul>
+            <li>每晚固定时段观看，避免一口气追完全剧</li>
+            <li>悬疑剧尽量按顺序看，减少信息断层</li>
+            <li>家庭向剧集适合与家人共看，讨论体验更好</li>
+            <li>通勤时段可用移动设备补看短集数剧集</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="stats" style="margin-top:2rem;">
+        <div class="stats-grid">
+          <div>
+            <div class="stat-num">6+</div>
+            <div class="stat-label">剧集类型方向</div>
+          </div>
+          <div>
+            <div class="stat-num">200+</div>
+            <div class="stat-label">整理入库片单</div>
+          </div>
+          <div>
+            <div class="stat-num">4</div>
+            <div class="stat-label">常见观看场景</div>
+          </div>
+          <div>
+            <div class="stat-num">每日</div>
+            <div class="stat-label">片单更新维护</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Steps -->
+  <section id="steps" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker">Steps</div>
+          <h2>在天娯影院找到想看的电视剧，只需四步</h2>
+        </div>
+        <p>从类型筛选到进入观看，流程尽量短，减少中间跳转。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>浏览片单</h3>
+          <p>先看热播片单，按都市、悬疑、古装、家庭四类快速浏览，了解每部剧的故事方向与集数规模。</p>
+        </div>
+        <div class="step">
+          <h3>筛选类型</h3>
+          <p>使用类型标签缩小范围，点击后页面只保留对应剧集，喜欢哪类就集中看哪类，不用逐页翻找。</p>
+        </div>
+        <div class="step">
+          <h3>确认剧集信息</h3>
+          <p>阅读剧集简介与观看提示，判断是否适合自己当下的心情与时间安排，再决定是否开始。</p>
+        </div>
+        <div class="step">
+          <h3>进入在线观看</h3>
+          <p>确认后进入观看入口，选择合适清晰度与设备，保持网络稳定即可开始免费观看电视剧在线看。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把天娯影院加入你的追剧收藏</h2>
+          <p>片单会随剧集热度更新。收藏本页，下次打开就能直接回到电视剧目录，省去重复搜索的时间。</p>
+        </div>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="favBtn" type="button">☆ 收藏本页</button>
+          <button class="btn btn-ghost" id="shareBtn" type="button">复制分享链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker">FAQ</div>
+          <h2>关于天娯影院在线看剧的常见问题</h2>
+        </div>
+        <p>点击问题即可展开答案，内容围绕在线观看与追剧体验整理。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            天娯影院的电视剧片单多久更新一次？
+            <span class="ico" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><p>片单按周维护，话题度较高的新剧与长期口碑稳定的旧剧会优先调整位置。遇到大结局或重要节点，相关剧集说明也会同步补充，方便判断是否适合现在开始看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            在线看电视剧时画面卡顿怎么办？
+            <span class="ico" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><p>先检查网络是否稳定，再确认是否同时打开了多个高占用应用。若仍卡顿，可切换到较低清晰度，或暂停片刻等待缓冲。使用有线网络或靠近路由器通常能明显改善体验。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            手机、平板和电视都能观看吗？
+            <span class="ico" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><p>页面本身适配移动端与桌面端，手机、平板与电脑浏览器均可正常浏览片单。若在电视上观看，可将设备投屏至大屏，建议优先选择横屏与稳定网络环境。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            如何快速找到适合自己的剧集类型？
+            <span class="ico" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><p>可以先问自己一个问题：现在想放松还是想动脑。放松优先选择家庭生活与都市情感剧，动脑优先选择悬疑推理剧，喜欢长线故事与外景质感则从古装传奇剧入手，再结合片单标签确认。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            看到喜欢的剧集如何记住下次继续看？
+            <span class="ico" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><p>可以收藏本页，并在片单中记下剧名与集数。页面提供了收藏与点赞按钮，点过之后会有明显状态变化，方便区分已经关注过的剧集方向。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>天娯影院</h3>
+        <p>天娯影院围绕免费观看电视剧在线看的需求，整理都市、悬疑、古装、家庭等类型剧集片单，提供清晰的追剧指引与观看入口说明，让在线看剧更省心。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">平台简介</a></li>
+          <li><a href="#drama">热播剧集</a></li>
+          <li><a href="#guide">追剧指南</a></li>
+          <li><a href="#steps">观看步骤</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>剧集类型</h3>
+        <ul>
+          <li>都市情感剧 · 职场与生活</li>
+          <li>悬疑推理剧 · 线索与反转</li>
+          <li>古装传奇剧 · 群像与长线</li>
+          <li>家庭生活剧 · 日常与温情</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 天娯影院 · 电视剧在线观看指南</span>
+      <span>关键词：天娯影院 免费观看电视剧 在线看</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "天娯影院",
+  "url": "https://www.tianyu-cinema.example/",
+  "description": "天娯影院免费观看电视剧在线看频道，提供都市、悬疑、古装、家庭等类型剧集片单与在线观看指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "天娯影院"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mobilePanel = document.getElementById('mobilePanel');
+  menuToggle.addEventListener('click', function(){
+    var open = mobilePanel.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕' : '☰';
+  });
+  mobilePanel.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mobilePanel.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 类型筛选 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('#dramaGrid .card');
+  var emptyTip = document.getElementById('filterEmpty');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var type = btn.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = (type === 'all') || (card.getAttribute('data-type') === type);
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      emptyTip.style.display = visible === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      var n = liked ? base + 1 : base;
+      btn.textContent = (liked ? '♥ ' : '♡ ') + n;
+      if(liked){ showToast('已点赞，感谢你的支持'); }
+    });
+  });
+
+  /* 收藏状态切换 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.classList.toggle('btn-ghost');
+    if(favBtn.classList.contains('btn-ghost')){
+      favBtn.classList.remove('btn-primary');
+      favBtn.classList.add('btn-primary');
+      favBtn.classList.remove('btn-ghost');
+    }
+    var saved = favBtn.textContent.indexOf('★') !== 0;
+    if(saved){
+      favBtn.textContent = '★ 已收藏';
+      showToast('已收藏本页，下次可直接访问');
+    } else {
+      favBtn.textContent = '☆ 收藏本页';
+      showToast('已取消收藏');
+    }
+  });
+
+  /* 复制分享链接 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给朋友');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
